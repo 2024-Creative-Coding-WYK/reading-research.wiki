@@ -11,5 +11,5 @@ When creating this building generator, the most important thing was that the sam
 I used a for loop to make the floors of the building repeat as many times as the result of the heightY variable so that they are drawn on the canvas. I also used another for loop inside the for loop to make the windows repeat as many times as the windowX variable so that they can repeat vertically as many times as the heightY variable. 
 
 Here are the initial sketches of the project
-![IMG_5805](https://github.com/user-attachments/assets/7767287f-e1c4-48f2-ae6e-97fb14a27f6c)
 ![IMG_5804](https://github.com/user-attachments/assets/8f10f893-b5c1-4db9-8d1b-5e320fb8fbbb)
+![IMG_5805](https://github.com/user-attachments/assets/7767287f-e1c4-48f2-ae6e-97fb14a27f6c)
