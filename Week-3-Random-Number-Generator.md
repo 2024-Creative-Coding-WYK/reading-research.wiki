@@ -1,4 +1,4 @@
-# **Random Number Generator### **
+****Random Number Generator
 
 ![IMG_6437](https://github.com/user-attachments/assets/feca3d34-bc67-4738-ad95-9e753182b818)
 
