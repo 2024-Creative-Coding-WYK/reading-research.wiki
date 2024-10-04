@@ -1,0 +1,5 @@
+365 Knitting Clock 
+This clock resonated with me not only because it visually displays the passage of time, but also because of the texture of the knit. I think the knit sags as the fabric gains weight over time, representing the “boredom” of time. Also, according to Einstein, time can either stretch or shrink depending on gravity, and I think the elasticity of the knit fabric reflects that well. 
+
+The Bent Hands by Giha Woo and Shingoeun
+Speaking from my own experience, I don't think about jet lag as much as you might think. The time difference between my home country of Korea and New York is something I calculate so often that I don't need to look up the world time to know it. Sometimes I have to look up the time in the UK for football, and it's obviously different from the Korea-New York time difference I'm used to, so it's a bit confusing to me. However, I think the designers of this watch have done a good job of making it visually pleasing, without forgetting that the time difference decreases gradually from one point. 
