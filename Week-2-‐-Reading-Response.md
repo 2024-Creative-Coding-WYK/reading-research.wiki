@@ -5,3 +5,4 @@
 	Compton said that the generator should deliver a meaningful experience to the user. To do so, the generator should set the target user group and design an algorithm that can provide value to them. In this process, the software developer should consider what kind of outcome will give value to them, which implies the perspective of a specific group, as Fuller said.
 
 	In conclusion, developing for the target user group will result in the creation of a non-neutral algorithm. This is not necessarily bad, but as a developer, they should feel responsible for how the algorithm will affect the user.
+***
