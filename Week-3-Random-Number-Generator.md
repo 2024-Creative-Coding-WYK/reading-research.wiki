@@ -1,3 +1,9 @@
+Reading response
+
+10 PRINT CHR$(205.5+RND(1)); : GOTO 10 deals with randomness in computing. The main part of the article I read was that the author used a pseudorandom algorithm to generate values that look like real randomness using deterministic rules. The author also discussed randomness in an artistic context, citing artists such as Marcel Duchamp and John Cage as examples of using randomness to break the mold of traditional aesthetics and rationality. In conclusion, the author said that randomness in computing and art is not just for random results but for structured randomness. 
+
+Reading this article reminded me of Kate Compton's article from last week. Generators are based on randomness, but to give users value to the results of the generator, it is necessary to give them appropriate control and balance to provide a meaningful experience. Reading the two articles over the past two weeks, I felt that randomness should be used to achieve unexpected results rather than something random.
+
 ****Random Number Generator
 
 ![IMG_6437](https://github.com/user-attachments/assets/feca3d34-bc67-4738-ad95-9e753182b818)
